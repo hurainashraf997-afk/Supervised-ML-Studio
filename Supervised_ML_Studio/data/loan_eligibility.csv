@@ -1,0 +1,901 @@
+applicant_income,loan_amount,credit_score,loan_term_months,employment_status,education,property_area,eligibility
+75714,1576155,714,120,Salaried,Graduate,Semiurban,Eligible
+39241,2467611,759,300,Self-Employed,Not Graduate,Urban,Eligible
+153087,1620776,622,240,Salaried,Graduate,Urban,Eligible
+93669,3989931,646,120,Self-Employed,Graduate,Semiurban,Eligible
+119100,4837143,537,180,Self-Employed,Not Graduate,Rural,Eligible
+72443,4097416,796,360,Salaried,Not Graduate,Semiurban,Eligible
+110444,2252139,797,120,Salaried,Not Graduate,Urban,Eligible
+109234,2566097,520,240,Salaried,Not Graduate,Urban,Eligible
+99328,2290915,588,240,Salaried,Graduate,Urban,Eligible
+190221,3988349,559,120,Self-Employed,Not Graduate,Urban,Eligible
+155495,2806430,820,120,Unemployed,Graduate,Semiurban,Eligible
+128024,2393812,476,360,Self-Employed,Graduate,Semiurban,Eligible
+44150,2106561,533,240,Salaried,Not Graduate,Urban,Eligible
+150409,1937723,576,180,Self-Employed,Not Graduate,Urban,Eligible
+58604,2808090,674,120,Self-Employed,Not Graduate,Rural,Eligible
+90883,3476076,549,240,Salaried,Graduate,Rural,Eligible
+114258,2218443,665,300,Self-Employed,Not Graduate,Semiurban,Eligible
+50779,4052640,749,300,Salaried,Graduate,Semiurban,Eligible
+108361,4150903,782,120,Salaried,Not Graduate,Semiurban,Eligible
+79928,2202484,489,300,Salaried,Not Graduate,Semiurban,Eligible
+215144,4554349,505,360,Salaried,Graduate,Urban,Eligible
+217445,947903,488,180,Self-Employed,Not Graduate,Semiurban,Eligible
+19059,4667340,814,120,Salaried,Not Graduate,Rural,Eligible
+157760,1541090,711,360,Salaried,Not Graduate,Semiurban,Eligible
+166607,2865051,663,240,Salaried,Not Graduate,Rural,Eligible
+105693,1489563,767,300,Salaried,Not Graduate,Semiurban,Eligible
+126836,2266527,685,180,Salaried,Graduate,Urban,Eligible
+201258,1766301,544,180,Salaried,Graduate,Semiurban,Eligible
+105687,3555676,654,180,Self-Employed,Not Graduate,Rural,Eligible
+32954,497829,731,180,Salaried,Not Graduate,Semiurban,Eligible
+104421,4207785,464,240,Self-Employed,Not Graduate,Semiurban,Eligible
+76902,4528842,693,120,Salaried,Graduate,Urban,Eligible
+106791,2858612,649,360,Self-Employed,Graduate,Rural,Eligible
+71383,2781646,477,240,Self-Employed,Not Graduate,Semiurban,Eligible
+52770,3529907,555,360,Salaried,Not Graduate,Urban,Eligible
+246604,1075464,629,240,Salaried,Graduate,Semiurban,Eligible
+47897,3773673,587,180,Unemployed,Graduate,Urban,Eligible
+181814,1171497,566,240,Salaried,Graduate,Rural,Eligible
+184477,3414329,710,120,Self-Employed,Graduate,Rural,Eligible
+161326,1597332,612,360,Salaried,Graduate,Urban,Eligible
+229457,3756054,649,300,Salaried,Graduate,Rural,Eligible
+19156,3976181,770,120,Salaried,Graduate,Urban,Eligible
+87977,1122362,487,240,Self-Employed,Not Graduate,Semiurban,Eligible
+60759,3125429,594,240,Salaried,Not Graduate,Semiurban,Eligible
+151846,2542035,479,180,Self-Employed,Not Graduate,Urban,Eligible
+165445,1540796,821,120,Self-Employed,Graduate,Rural,Eligible
+226313,2982515,524,300,Salaried,Graduate,Rural,Eligible
+106094,4964051,778,180,Salaried,Graduate,Semiurban,Eligible
+72728,112141,526,240,Salaried,Graduate,Urban,Eligible
+232433,4788693,579,180,Salaried,Graduate,Rural,Eligible
+174133,4294216,693,300,Self-Employed,Not Graduate,Semiurban,Eligible
+195416,2693930,783,120,Salaried,Not Graduate,Rural,Eligible
+121235,3089120,521,180,Salaried,Not Graduate,Semiurban,Eligible
+121793,1909036,535,240,Self-Employed,Graduate,Urban,Eligible
+108258,732768,803,240,Self-Employed,Graduate,Urban,Eligible
+191887,2900233,579,300,Salaried,Graduate,Urban,Eligible
+66862,4100149,534,120,Salaried,Graduate,Urban,Eligible
+244293,1232432,748,240,Salaried,Not Graduate,Urban,Eligible
+58814,3613579,486,300,Self-Employed,Graduate,Urban,Eligible
+124947,3765454,797,180,Salaried,Not Graduate,Rural,Eligible
+90990,3815667,801,120,Salaried,Graduate,Rural,Eligible
+167066,1766000,793,360,Salaried,Not Graduate,Urban,Eligible
+175920,2021008,568,300,Self-Employed,Not Graduate,Urban,Eligible
+231130,2139439,495,300,Self-Employed,Graduate,Rural,Eligible
+201098,4285592,620,300,Salaried,Not Graduate,Semiurban,Eligible
+75692,4512204,584,300,Self-Employed,Graduate,Semiurban,Eligible
+65944,2128735,834,300,Self-Employed,Not Graduate,Rural,Eligible
+223681,4852888,703,240,Salaried,Not Graduate,Semiurban,Eligible
+131185,2895494,828,120,Self-Employed,Not Graduate,Rural,Eligible
+40630,1986783,751,240,Salaried,Not Graduate,Semiurban,Eligible
+209393,103147,736,180,Unemployed,Graduate,Semiurban,Eligible
+168439,3094272,494,300,Salaried,Not Graduate,Urban,Eligible
+23932,3259878,477,240,Salaried,Not Graduate,Semiurban,Eligible
+199618,4845074,468,360,Salaried,Graduate,Rural,Eligible
+158911,3619061,687,240,Salaried,Graduate,Semiurban,Eligible
+160588,245403,530,240,Self-Employed,Not Graduate,Urban,Eligible
+218665,2878835,846,360,Salaried,Not Graduate,Semiurban,Eligible
+132964,3739614,503,240,Salaried,Graduate,Rural,Eligible
+125013,2533138,829,180,Salaried,Not Graduate,Rural,Eligible
+161224,2203820,717,180,Self-Employed,Not Graduate,Semiurban,Eligible
+63885,4068688,492,360,Self-Employed,Graduate,Rural,Eligible
+53185,3095721,473,300,Salaried,Graduate,Urban,Eligible
+213756,3438726,608,120,Salaried,Graduate,Semiurban,Eligible
+68012,2374110,585,240,Salaried,Not Graduate,Semiurban,Eligible
+135007,1462562,576,180,Self-Employed,Graduate,Urban,Eligible
+80616,2643546,661,300,Self-Employed,Graduate,Rural,Eligible
+71466,4799459,502,120,Salaried,Not Graduate,Rural,Eligible
+156684,3053083,501,300,Self-Employed,Not Graduate,Urban,Eligible
+204148,3565609,728,300,Salaried,Not Graduate,Urban,Eligible
+120521,708251,847,180,Self-Employed,Graduate,Rural,Eligible
+50184,4940900,559,120,Salaried,Not Graduate,Rural,Eligible
+74718,1299042,823,300,Salaried,Graduate,Rural,Eligible
+56181,4859180,588,180,Salaried,Graduate,Urban,Eligible
+222811,2284230,584,360,Salaried,Not Graduate,Rural,Eligible
+92130,4602657,486,300,Unemployed,Not Graduate,Rural,Eligible
+104749,4469879,619,360,Salaried,Graduate,Rural,Eligible
+34480,3801320,649,240,Self-Employed,Not Graduate,Rural,Eligible
+121479,4590397,716,360,Self-Employed,Graduate,Rural,Eligible
+230030,3086203,513,120,Self-Employed,Graduate,Semiurban,Eligible
+113050,4258995,525,180,Unemployed,Graduate,Urban,Eligible
+169088,943636,623,120,Salaried,Graduate,Urban,Eligible
+60210,444392,477,300,Salaried,Not Graduate,Rural,Eligible
+51162,2762421,507,240,Salaried,Not Graduate,Rural,Eligible
+187737,4068252,702,180,Salaried,Not Graduate,Urban,Eligible
+33250,3850344,832,180,Self-Employed,Graduate,Semiurban,Eligible
+122042,2686688,679,300,Salaried,Graduate,Urban,Eligible
+91475,2652200,508,120,Salaried,Graduate,Urban,Eligible
+21771,3088239,847,240,Salaried,Not Graduate,Semiurban,Eligible
+141239,4354371,659,300,Salaried,Graduate,Semiurban,Eligible
+241651,4224903,737,180,Self-Employed,Graduate,Semiurban,Eligible
+34042,637313,528,180,Salaried,Not Graduate,Semiurban,Eligible
+207257,3019131,681,180,Self-Employed,Not Graduate,Semiurban,Eligible
+143089,1966607,480,240,Self-Employed,Graduate,Rural,Eligible
+185865,4017120,700,180,Self-Employed,Graduate,Urban,Eligible
+40399,2579225,531,180,Salaried,Not Graduate,Urban,Eligible
+219629,4957581,814,240,Self-Employed,Graduate,Semiurban,Eligible
+20648,2218393,471,120,Salaried,Graduate,Semiurban,Eligible
+228379,3427643,711,240,Salaried,Not Graduate,Rural,Eligible
+170611,632074,505,120,Self-Employed,Graduate,Rural,Eligible
+96297,4668564,725,120,Self-Employed,Graduate,Semiurban,Eligible
+19647,852288,647,180,Salaried,Graduate,Urban,Eligible
+159742,1954021,837,180,Self-Employed,Graduate,Urban,Eligible
+38284,4204324,711,120,Salaried,Graduate,Semiurban,Eligible
+159243,4840353,599,360,Self-Employed,Graduate,Semiurban,Eligible
+197369,2473482,485,180,Unemployed,Graduate,Semiurban,Eligible
+80013,2475133,688,360,Salaried,Graduate,Urban,Eligible
+73383,338739,626,360,Self-Employed,Not Graduate,Rural,Eligible
+69492,4896478,471,360,Self-Employed,Not Graduate,Semiurban,Eligible
+70162,180807,683,360,Self-Employed,Graduate,Semiurban,Eligible
+44426,227821,534,120,Self-Employed,Graduate,Urban,Eligible
+75930,2420029,543,180,Self-Employed,Not Graduate,Rural,Eligible
+170960,117802,453,300,Salaried,Not Graduate,Semiurban,Eligible
+88183,905455,599,240,Self-Employed,Not Graduate,Urban,Eligible
+199173,3175827,537,120,Salaried,Graduate,Urban,Eligible
+208075,3555117,478,240,Unemployed,Graduate,Semiurban,Eligible
+194541,1561050,624,360,Salaried,Graduate,Urban,Eligible
+143170,3997084,538,360,Salaried,Not Graduate,Rural,Eligible
+91375,3077805,503,180,Self-Employed,Graduate,Rural,Eligible
+233735,1218653,637,180,Salaried,Graduate,Rural,Eligible
+65620,3590971,475,180,Salaried,Graduate,Semiurban,Eligible
+125766,3001667,847,180,Self-Employed,Graduate,Semiurban,Eligible
+123238,4079351,638,180,Salaried,Graduate,Semiurban,Eligible
+190976,856778,849,180,Salaried,Graduate,Semiurban,Eligible
+144860,1231188,803,240,Salaried,Not Graduate,Semiurban,Eligible
+203487,1587554,842,120,Salaried,Not Graduate,Semiurban,Eligible
+231228,1772933,667,180,Salaried,Not Graduate,Rural,Eligible
+108625,4455097,619,180,Salaried,Graduate,Urban,Eligible
+220958,3689453,738,120,Salaried,Not Graduate,Urban,Eligible
+57366,2766080,482,360,Salaried,Not Graduate,Rural,Eligible
+230525,2748223,786,300,Salaried,Graduate,Rural,Eligible
+59293,4440854,579,360,Self-Employed,Graduate,Rural,Eligible
+215260,2289294,452,240,Self-Employed,Not Graduate,Semiurban,Eligible
+108537,1203714,545,120,Salaried,Graduate,Semiurban,Eligible
+241782,770805,547,360,Salaried,Graduate,Urban,Eligible
+47973,1717119,455,240,Self-Employed,Graduate,Urban,Eligible
+125995,3301137,718,300,Self-Employed,Graduate,Rural,Eligible
+227236,2407665,488,180,Salaried,Graduate,Semiurban,Eligible
+29013,2166734,789,240,Salaried,Graduate,Semiurban,Eligible
+79483,2452392,631,240,Salaried,Graduate,Urban,Eligible
+37386,4876886,738,180,Self-Employed,Not Graduate,Semiurban,Eligible
+92535,4988475,586,240,Unemployed,Graduate,Rural,Eligible
+108544,890333,502,300,Unemployed,Graduate,Semiurban,Eligible
+161582,660782,522,120,Salaried,Graduate,Semiurban,Eligible
+77783,1297110,708,120,Salaried,Not Graduate,Rural,Eligible
+54814,4274628,737,360,Salaried,Not Graduate,Urban,Eligible
+57426,2351624,557,240,Salaried,Graduate,Urban,Eligible
+235709,4332041,593,360,Salaried,Graduate,Semiurban,Eligible
+239143,3269080,828,300,Self-Employed,Graduate,Semiurban,Eligible
+69365,2810673,791,300,Salaried,Graduate,Rural,Eligible
+63337,1479422,615,360,Unemployed,Not Graduate,Urban,Eligible
+30573,1785782,546,300,Salaried,Graduate,Urban,Eligible
+240575,823816,570,180,Salaried,Not Graduate,Semiurban,Eligible
+181826,2644207,665,240,Self-Employed,Graduate,Semiurban,Eligible
+194514,1473830,677,180,Self-Employed,Graduate,Rural,Eligible
+85413,1533091,523,180,Salaried,Not Graduate,Semiurban,Eligible
+166699,293779,476,300,Self-Employed,Graduate,Semiurban,Eligible
+31875,4015626,648,120,Salaried,Not Graduate,Urban,Eligible
+174836,4702381,769,300,Salaried,Graduate,Semiurban,Eligible
+152480,2541567,511,240,Salaried,Not Graduate,Semiurban,Eligible
+94902,2726557,613,180,Salaried,Graduate,Semiurban,Eligible
+182828,4636626,514,120,Self-Employed,Graduate,Semiurban,Eligible
+167971,2606265,547,300,Salaried,Not Graduate,Semiurban,Eligible
+119847,3151187,695,360,Self-Employed,Graduate,Urban,Eligible
+61312,2197667,564,300,Self-Employed,Graduate,Urban,Eligible
+23467,2620164,555,240,Salaried,Not Graduate,Urban,Eligible
+235547,2657134,849,300,Salaried,Graduate,Semiurban,Eligible
+83275,3584239,519,240,Salaried,Not Graduate,Rural,Eligible
+88016,3060518,525,180,Self-Employed,Not Graduate,Rural,Eligible
+176007,2569271,822,180,Self-Employed,Not Graduate,Urban,Eligible
+77203,471624,670,180,Self-Employed,Graduate,Urban,Eligible
+105175,4532081,467,360,Salaried,Graduate,Semiurban,Eligible
+182989,4452565,620,300,Salaried,Not Graduate,Urban,Eligible
+156127,1003785,676,120,Salaried,Graduate,Semiurban,Eligible
+170296,1537227,551,360,Salaried,Graduate,Semiurban,Eligible
+19083,4869408,669,120,Self-Employed,Graduate,Rural,Eligible
+122701,1673205,710,240,Salaried,Graduate,Semiurban,Eligible
+128262,4079733,550,120,Salaried,Graduate,Rural,Eligible
+164727,3950167,775,180,Salaried,Not Graduate,Semiurban,Eligible
+53138,4317593,631,300,Salaried,Not Graduate,Rural,Eligible
+55002,178403,836,360,Self-Employed,Not Graduate,Semiurban,Eligible
+194884,2466248,485,360,Salaried,Graduate,Semiurban,Eligible
+174212,2871005,580,360,Unemployed,Graduate,Semiurban,Eligible
+206194,4202287,739,180,Self-Employed,Graduate,Semiurban,Eligible
+80781,1199889,808,120,Self-Employed,Not Graduate,Rural,Eligible
+249443,1603193,538,360,Self-Employed,Graduate,Semiurban,Eligible
+81297,981513,843,360,Self-Employed,Graduate,Urban,Eligible
+169023,3833546,527,180,Self-Employed,Graduate,Semiurban,Eligible
+55625,4994475,616,120,Salaried,Not Graduate,Semiurban,Eligible
+231092,788205,576,300,Salaried,Not Graduate,Semiurban,Eligible
+95111,1242265,620,120,Self-Employed,Not Graduate,Urban,Eligible
+204174,1604554,811,120,Salaried,Graduate,Urban,Eligible
+94850,4456247,743,360,Salaried,Not Graduate,Urban,Eligible
+201476,2284090,769,240,Self-Employed,Graduate,Semiurban,Eligible
+123369,1481482,551,120,Salaried,Graduate,Urban,Eligible
+32497,1679366,829,300,Salaried,Graduate,Semiurban,Eligible
+62177,3030784,624,180,Self-Employed,Graduate,Urban,Eligible
+176557,1996383,711,240,Salaried,Graduate,Urban,Eligible
+62777,788008,729,360,Self-Employed,Graduate,Urban,Eligible
+81873,4118513,715,180,Salaried,Graduate,Urban,Eligible
+143683,2168943,691,300,Self-Employed,Not Graduate,Urban,Eligible
+76707,1357711,642,360,Self-Employed,Not Graduate,Rural,Eligible
+47899,3669325,709,240,Salaried,Not Graduate,Urban,Eligible
+162837,3751877,812,360,Salaried,Graduate,Semiurban,Eligible
+177824,859678,606,240,Salaried,Graduate,Semiurban,Eligible
+188067,461189,654,240,Salaried,Not Graduate,Rural,Eligible
+236995,322528,522,360,Salaried,Graduate,Semiurban,Eligible
+46882,3852121,592,300,Unemployed,Graduate,Semiurban,Not Eligible
+117016,3166133,759,360,Salaried,Graduate,Rural,Eligible
+72286,3980913,706,300,Self-Employed,Not Graduate,Rural,Eligible
+227056,3169392,534,300,Salaried,Graduate,Urban,Eligible
+143231,2068323,669,180,Unemployed,Not Graduate,Rural,Eligible
+40809,2988829,775,180,Salaried,Graduate,Semiurban,Eligible
+178578,3640141,499,360,Salaried,Graduate,Urban,Eligible
+27966,2054339,474,300,Salaried,Graduate,Semiurban,Eligible
+81608,4584178,607,180,Salaried,Graduate,Rural,Eligible
+185357,4508070,713,180,Self-Employed,Graduate,Urban,Eligible
+135393,4023493,575,300,Salaried,Not Graduate,Urban,Eligible
+194557,4962106,779,120,Salaried,Graduate,Rural,Eligible
+150516,2013187,789,120,Salaried,Graduate,Semiurban,Eligible
+213589,659119,663,300,Self-Employed,Not Graduate,Urban,Eligible
+148515,2472646,601,180,Salaried,Graduate,Rural,Eligible
+31181,3754859,466,300,Salaried,Graduate,Semiurban,Eligible
+34532,3918851,779,240,Salaried,Graduate,Urban,Eligible
+198242,2003746,809,360,Salaried,Graduate,Urban,Eligible
+26955,1533713,627,240,Salaried,Graduate,Semiurban,Eligible
+105356,2282816,657,360,Unemployed,Not Graduate,Urban,Eligible
+21736,4039025,752,360,Salaried,Graduate,Semiurban,Eligible
+88374,396922,728,180,Self-Employed,Not Graduate,Urban,Eligible
+156071,1707548,504,360,Salaried,Graduate,Urban,Eligible
+58141,1226412,719,300,Salaried,Not Graduate,Rural,Eligible
+126134,4049353,820,120,Salaried,Not Graduate,Urban,Eligible
+249075,2401323,751,120,Salaried,Graduate,Rural,Eligible
+34354,525322,642,180,Salaried,Graduate,Urban,Eligible
+32769,1382755,659,120,Salaried,Graduate,Semiurban,Eligible
+80929,317546,554,180,Salaried,Not Graduate,Urban,Eligible
+209865,2430224,714,360,Unemployed,Not Graduate,Semiurban,Eligible
+112145,4988609,546,240,Salaried,Graduate,Semiurban,Eligible
+166362,2879433,587,120,Salaried,Not Graduate,Urban,Eligible
+25857,4360339,556,240,Salaried,Graduate,Semiurban,Eligible
+188538,3738702,584,180,Salaried,Graduate,Rural,Eligible
+33642,4425952,597,360,Self-Employed,Not Graduate,Semiurban,Eligible
+183118,1623977,483,120,Salaried,Graduate,Urban,Eligible
+52317,4761271,737,300,Self-Employed,Graduate,Rural,Eligible
+217156,1269348,626,240,Salaried,Not Graduate,Urban,Eligible
+86702,2247749,830,120,Salaried,Graduate,Urban,Eligible
+60639,3438241,522,300,Unemployed,Not Graduate,Semiurban,Eligible
+96115,1505494,718,240,Salaried,Graduate,Urban,Eligible
+18191,1395836,521,300,Self-Employed,Graduate,Urban,Eligible
+56308,737122,669,300,Salaried,Graduate,Rural,Eligible
+156858,120590,646,300,Unemployed,Not Graduate,Semiurban,Eligible
+87780,2555924,629,240,Salaried,Graduate,Rural,Eligible
+100095,4935114,712,120,Salaried,Graduate,Semiurban,Eligible
+205277,1178236,782,120,Self-Employed,Not Graduate,Semiurban,Eligible
+46718,2256782,577,240,Salaried,Not Graduate,Rural,Eligible
+109846,4684199,790,180,Salaried,Not Graduate,Urban,Eligible
+61184,3884327,524,300,Unemployed,Graduate,Semiurban,Not Eligible
+130020,119615,567,240,Salaried,Graduate,Rural,Eligible
+94965,2552921,574,360,Self-Employed,Graduate,Urban,Eligible
+28725,801664,832,120,Self-Employed,Not Graduate,Rural,Eligible
+34294,1310393,497,180,Self-Employed,Not Graduate,Urban,Eligible
+215741,1307731,608,300,Self-Employed,Not Graduate,Semiurban,Eligible
+31203,3101138,620,120,Salaried,Graduate,Rural,Eligible
+199588,1074887,770,180,Salaried,Graduate,Urban,Eligible
+230518,1334144,644,300,Salaried,Graduate,Rural,Eligible
+126067,1206314,837,240,Self-Employed,Graduate,Urban,Eligible
+90407,1848739,746,300,Self-Employed,Graduate,Urban,Eligible
+198105,3314633,732,240,Salaried,Graduate,Semiurban,Eligible
+245877,2059837,751,360,Salaried,Not Graduate,Semiurban,Eligible
+45939,1704809,514,360,Salaried,Not Graduate,Rural,Eligible
+241733,2636252,630,360,Salaried,Not Graduate,Rural,Eligible
+236946,3113619,685,120,Self-Employed,Not Graduate,Rural,Eligible
+51076,175259,533,240,Salaried,Not Graduate,Semiurban,Eligible
+30699,4462263,497,120,Self-Employed,Not Graduate,Urban,Eligible
+183862,4590510,504,180,Self-Employed,Graduate,Rural,Eligible
+36019,3052528,766,180,Unemployed,Not Graduate,Semiurban,Eligible
+157386,2915552,713,300,Salaried,Graduate,Urban,Eligible
+33023,3503210,562,240,Unemployed,Graduate,Rural,Not Eligible
+178230,2260238,745,360,Self-Employed,Graduate,Semiurban,Eligible
+71755,1890966,728,180,Self-Employed,Not Graduate,Semiurban,Eligible
+40316,1828184,777,300,Salaried,Not Graduate,Semiurban,Eligible
+33454,882718,814,300,Salaried,Not Graduate,Rural,Eligible
+61745,4221726,803,360,Self-Employed,Not Graduate,Urban,Eligible
+143454,1670861,522,180,Salaried,Not Graduate,Semiurban,Eligible
+35780,1493565,758,300,Salaried,Graduate,Urban,Eligible
+204127,4824984,607,120,Salaried,Not Graduate,Semiurban,Eligible
+158159,2582862,611,240,Salaried,Not Graduate,Urban,Eligible
+86974,3146875,709,240,Salaried,Not Graduate,Semiurban,Eligible
+246889,1302682,691,360,Salaried,Graduate,Rural,Eligible
+170781,1459804,618,300,Salaried,Graduate,Semiurban,Eligible
+173900,3668861,850,360,Unemployed,Not Graduate,Rural,Eligible
+58355,2309484,520,360,Unemployed,Graduate,Rural,Eligible
+182896,823949,488,240,Salaried,Graduate,Urban,Eligible
+147732,4194013,461,300,Salaried,Graduate,Semiurban,Eligible
+246423,2073530,776,120,Salaried,Graduate,Semiurban,Eligible
+128895,3375373,613,240,Salaried,Graduate,Semiurban,Eligible
+175298,1772245,625,120,Self-Employed,Not Graduate,Rural,Eligible
+97141,2847198,710,300,Salaried,Not Graduate,Semiurban,Eligible
+27322,3900588,624,360,Salaried,Not Graduate,Urban,Eligible
+47676,4437298,680,300,Salaried,Graduate,Semiurban,Eligible
+219145,1115988,473,360,Salaried,Graduate,Urban,Eligible
+189244,3394953,512,180,Self-Employed,Graduate,Semiurban,Eligible
+102605,4581732,823,360,Self-Employed,Graduate,Semiurban,Eligible
+179895,3249375,630,240,Salaried,Graduate,Rural,Eligible
+19012,801140,517,300,Salaried,Not Graduate,Urban,Eligible
+26626,1029863,598,300,Unemployed,Not Graduate,Semiurban,Eligible
+135678,1093731,584,300,Salaried,Graduate,Urban,Eligible
+162991,621304,559,180,Self-Employed,Graduate,Semiurban,Eligible
+235387,3793290,567,300,Self-Employed,Graduate,Semiurban,Eligible
+194240,4829196,742,300,Salaried,Graduate,Semiurban,Eligible
+77700,2632709,492,360,Self-Employed,Graduate,Urban,Eligible
+207111,3034406,574,240,Salaried,Graduate,Urban,Eligible
+132031,3891131,637,240,Self-Employed,Graduate,Semiurban,Eligible
+209639,2136848,666,240,Salaried,Graduate,Semiurban,Eligible
+58316,2415042,803,120,Salaried,Not Graduate,Urban,Eligible
+24084,2986202,820,120,Salaried,Graduate,Semiurban,Eligible
+31384,1592750,569,120,Salaried,Graduate,Urban,Eligible
+247885,402878,666,300,Salaried,Graduate,Semiurban,Eligible
+36686,2882088,458,240,Salaried,Graduate,Semiurban,Eligible
+235929,4128423,697,360,Self-Employed,Graduate,Rural,Eligible
+186666,458817,511,300,Salaried,Not Graduate,Rural,Eligible
+51881,1161563,479,120,Salaried,Not Graduate,Rural,Eligible
+218465,1388661,719,120,Unemployed,Not Graduate,Urban,Eligible
+51456,4042275,521,180,Unemployed,Graduate,Rural,Eligible
+51245,2572536,641,360,Salaried,Graduate,Semiurban,Eligible
+151521,2718454,490,120,Salaried,Graduate,Semiurban,Eligible
+84889,3261789,749,120,Self-Employed,Graduate,Rural,Eligible
+85471,1455202,756,120,Self-Employed,Not Graduate,Urban,Eligible
+63246,3596373,680,240,Salaried,Graduate,Urban,Eligible
+158981,248028,785,360,Self-Employed,Graduate,Rural,Eligible
+24230,657224,625,300,Salaried,Graduate,Semiurban,Eligible
+74857,4097583,524,240,Salaried,Graduate,Semiurban,Eligible
+146396,3325208,510,120,Self-Employed,Not Graduate,Urban,Eligible
+130878,964654,537,180,Self-Employed,Graduate,Semiurban,Eligible
+180381,2249899,530,240,Self-Employed,Graduate,Urban,Eligible
+68168,353845,579,180,Salaried,Graduate,Semiurban,Eligible
+168307,3392061,535,300,Salaried,Not Graduate,Semiurban,Eligible
+194306,3803800,687,360,Salaried,Graduate,Rural,Eligible
+108028,1464158,509,180,Salaried,Not Graduate,Rural,Eligible
+77580,1815211,699,180,Salaried,Graduate,Urban,Eligible
+146762,1260407,583,120,Salaried,Graduate,Urban,Eligible
+152295,2007736,725,300,Salaried,Not Graduate,Semiurban,Eligible
+39831,1434338,655,240,Self-Employed,Graduate,Rural,Eligible
+149106,1310631,812,180,Salaried,Graduate,Urban,Eligible
+53798,2208009,626,180,Salaried,Graduate,Semiurban,Eligible
+149967,4309974,568,120,Self-Employed,Graduate,Semiurban,Eligible
+234176,3837395,686,240,Salaried,Graduate,Urban,Eligible
+142600,1556914,714,300,Self-Employed,Not Graduate,Semiurban,Eligible
+194669,4719947,626,180,Salaried,Graduate,Urban,Eligible
+89851,1129943,674,120,Salaried,Graduate,Semiurban,Eligible
+232075,4562629,638,240,Self-Employed,Graduate,Rural,Eligible
+206559,1615323,572,300,Salaried,Not Graduate,Semiurban,Eligible
+230669,2747293,575,180,Self-Employed,Graduate,Urban,Eligible
+190050,1095432,813,180,Self-Employed,Graduate,Rural,Eligible
+168659,3833922,720,120,Salaried,Graduate,Urban,Eligible
+139800,1656510,488,300,Self-Employed,Graduate,Rural,Eligible
+233351,4375597,835,360,Self-Employed,Not Graduate,Rural,Eligible
+214780,506387,735,300,Unemployed,Graduate,Semiurban,Eligible
+114675,2559808,470,240,Salaried,Graduate,Urban,Eligible
+37871,876797,741,300,Salaried,Graduate,Rural,Eligible
+18838,4455888,686,180,Self-Employed,Not Graduate,Rural,Not Eligible
+72167,2143559,817,120,Salaried,Graduate,Semiurban,Eligible
+32516,3404922,646,180,Salaried,Graduate,Rural,Eligible
+67068,4409387,657,300,Salaried,Graduate,Rural,Eligible
+43401,2724621,576,300,Salaried,Not Graduate,Rural,Eligible
+245604,380724,578,360,Salaried,Not Graduate,Urban,Eligible
+40122,1181537,697,360,Salaried,Graduate,Semiurban,Eligible
+163438,1142106,781,180,Salaried,Not Graduate,Urban,Eligible
+99594,4579497,807,120,Salaried,Not Graduate,Urban,Eligible
+58417,4550893,759,180,Unemployed,Graduate,Semiurban,Eligible
+180694,2437103,694,360,Salaried,Graduate,Urban,Eligible
+243168,4461071,650,360,Salaried,Graduate,Urban,Eligible
+201430,1305476,586,120,Salaried,Graduate,Rural,Eligible
+244255,3429309,757,120,Salaried,Graduate,Semiurban,Eligible
+154929,2020477,577,240,Unemployed,Graduate,Semiurban,Eligible
+174269,1278320,557,300,Unemployed,Not Graduate,Urban,Eligible
+51973,1325054,798,360,Salaried,Graduate,Rural,Eligible
+215760,2157071,686,300,Salaried,Not Graduate,Semiurban,Eligible
+191513,1764325,592,180,Salaried,Graduate,Semiurban,Eligible
+76933,1134982,796,120,Salaried,Graduate,Urban,Eligible
+100314,1737314,836,300,Salaried,Not Graduate,Urban,Eligible
+159726,730083,577,240,Salaried,Graduate,Urban,Eligible
+21014,4851384,659,360,Salaried,Graduate,Urban,Eligible
+207755,1961992,643,240,Salaried,Graduate,Rural,Eligible
+83096,626172,731,240,Salaried,Not Graduate,Semiurban,Eligible
+35394,2921525,831,180,Salaried,Graduate,Semiurban,Eligible
+94699,4427289,669,120,Salaried,Graduate,Rural,Eligible
+211898,1863670,770,360,Salaried,Graduate,Rural,Eligible
+81624,4241685,688,360,Salaried,Graduate,Urban,Eligible
+143092,3093040,805,120,Salaried,Graduate,Semiurban,Eligible
+206353,3722330,612,300,Salaried,Graduate,Semiurban,Eligible
+25820,1551648,604,180,Salaried,Graduate,Urban,Eligible
+194302,280979,619,240,Self-Employed,Graduate,Rural,Eligible
+84976,1794667,849,360,Unemployed,Not Graduate,Semiurban,Eligible
+179368,4629841,695,360,Salaried,Not Graduate,Semiurban,Eligible
+61637,3974300,511,120,Salaried,Graduate,Semiurban,Eligible
+50249,3942391,466,180,Self-Employed,Graduate,Rural,Eligible
+200885,4403742,658,360,Self-Employed,Graduate,Urban,Eligible
+205417,1929004,773,360,Salaried,Not Graduate,Semiurban,Eligible
+245667,1677966,642,120,Salaried,Graduate,Rural,Eligible
+175104,4633452,674,360,Salaried,Graduate,Rural,Eligible
+126084,2900427,770,240,Salaried,Graduate,Semiurban,Eligible
+63202,1559999,657,240,Salaried,Graduate,Urban,Eligible
+86490,1462995,814,120,Salaried,Graduate,Rural,Eligible
+168357,4398667,705,300,Salaried,Graduate,Rural,Eligible
+98295,361339,743,300,Salaried,Not Graduate,Semiurban,Eligible
+130174,402297,763,300,Salaried,Graduate,Semiurban,Eligible
+56990,3715500,701,300,Self-Employed,Not Graduate,Semiurban,Eligible
+119929,106615,470,360,Salaried,Not Graduate,Urban,Eligible
+73209,937917,621,360,Salaried,Graduate,Urban,Eligible
+44012,4954101,506,300,Salaried,Not Graduate,Rural,Eligible
+48611,2185991,654,360,Self-Employed,Not Graduate,Rural,Eligible
+138246,3665549,507,300,Salaried,Not Graduate,Urban,Eligible
+103009,2486522,654,300,Salaried,Not Graduate,Semiurban,Eligible
+41184,543799,587,240,Salaried,Graduate,Rural,Eligible
+137317,1003910,458,300,Self-Employed,Graduate,Urban,Eligible
+56106,3829385,500,120,Self-Employed,Graduate,Urban,Eligible
+21583,563321,651,240,Self-Employed,Graduate,Urban,Eligible
+48750,3013621,481,240,Self-Employed,Graduate,Urban,Eligible
+122057,1805263,793,360,Salaried,Graduate,Semiurban,Eligible
+239353,1914456,754,120,Salaried,Graduate,Semiurban,Eligible
+74067,4766200,734,300,Salaried,Not Graduate,Rural,Eligible
+84088,3069083,519,120,Self-Employed,Not Graduate,Rural,Eligible
+74295,3114164,769,360,Self-Employed,Graduate,Rural,Eligible
+100407,1816747,704,360,Salaried,Graduate,Rural,Eligible
+184419,1968910,606,180,Self-Employed,Graduate,Rural,Eligible
+92722,3460276,450,360,Salaried,Not Graduate,Semiurban,Eligible
+170555,290663,662,240,Salaried,Not Graduate,Rural,Eligible
+226394,1262779,769,360,Salaried,Graduate,Urban,Eligible
+237514,3041339,463,300,Self-Employed,Graduate,Rural,Eligible
+148608,3155327,471,120,Unemployed,Graduate,Urban,Eligible
+183471,552062,603,180,Salaried,Not Graduate,Semiurban,Eligible
+231245,3960349,655,240,Unemployed,Not Graduate,Urban,Eligible
+200512,2758465,640,180,Self-Employed,Graduate,Semiurban,Eligible
+87582,1264797,620,120,Self-Employed,Graduate,Rural,Eligible
+48630,3784557,552,360,Self-Employed,Graduate,Urban,Eligible
+44641,4955297,474,360,Salaried,Graduate,Semiurban,Eligible
+222636,2175568,462,240,Self-Employed,Not Graduate,Urban,Eligible
+147042,1488885,489,180,Salaried,Not Graduate,Urban,Eligible
+86752,1567116,726,120,Self-Employed,Graduate,Semiurban,Eligible
+98164,3003757,765,360,Salaried,Graduate,Semiurban,Eligible
+83350,332182,624,180,Self-Employed,Graduate,Urban,Eligible
+204042,2468803,481,120,Unemployed,Graduate,Semiurban,Eligible
+160078,221411,616,180,Salaried,Graduate,Rural,Eligible
+222026,289043,845,240,Unemployed,Not Graduate,Semiurban,Eligible
+88011,2207130,550,300,Salaried,Not Graduate,Rural,Eligible
+127637,3753018,646,180,Salaried,Graduate,Rural,Eligible
+46242,4428391,665,360,Salaried,Not Graduate,Semiurban,Eligible
+243355,529412,582,300,Self-Employed,Not Graduate,Semiurban,Eligible
+136752,1295907,625,360,Salaried,Graduate,Rural,Eligible
+146299,2166142,639,180,Salaried,Not Graduate,Semiurban,Eligible
+113970,2912871,640,300,Self-Employed,Graduate,Semiurban,Eligible
+80853,4936546,737,180,Salaried,Not Graduate,Urban,Eligible
+238030,3453098,682,300,Salaried,Graduate,Urban,Eligible
+131442,2737967,471,300,Self-Employed,Graduate,Urban,Eligible
+174547,398066,452,180,Self-Employed,Graduate,Semiurban,Eligible
+26655,495991,614,360,Self-Employed,Graduate,Rural,Eligible
+82015,850191,813,360,Self-Employed,Graduate,Urban,Eligible
+204528,3337865,464,360,Unemployed,Not Graduate,Urban,Eligible
+38377,1723256,478,180,Salaried,Graduate,Urban,Eligible
+41532,1280621,722,300,Salaried,Graduate,Semiurban,Eligible
+205882,3383456,630,120,Salaried,Not Graduate,Urban,Eligible
+89629,4095294,542,120,Salaried,Graduate,Urban,Eligible
+81539,2251272,533,360,Self-Employed,Graduate,Urban,Eligible
+149153,4421078,716,120,Self-Employed,Graduate,Urban,Eligible
+63221,3697555,660,360,Salaried,Graduate,Urban,Eligible
+27970,3609705,705,240,Salaried,Graduate,Rural,Eligible
+19032,4351229,562,180,Self-Employed,Not Graduate,Rural,Not Eligible
+36401,1000659,661,120,Unemployed,Graduate,Semiurban,Eligible
+54779,3816024,794,300,Salaried,Graduate,Urban,Eligible
+179498,4792911,576,300,Salaried,Graduate,Urban,Eligible
+87124,4962011,608,240,Salaried,Not Graduate,Urban,Eligible
+34652,2932414,515,360,Salaried,Graduate,Semiurban,Eligible
+21346,3796369,706,180,Salaried,Not Graduate,Semiurban,Eligible
+128683,4454173,463,240,Salaried,Graduate,Urban,Eligible
+212909,4275678,549,180,Self-Employed,Graduate,Semiurban,Eligible
+96577,4499180,735,240,Salaried,Graduate,Urban,Eligible
+32813,4178595,457,120,Salaried,Graduate,Semiurban,Eligible
+70914,1968421,846,240,Salaried,Graduate,Rural,Eligible
+133853,3678302,612,240,Unemployed,Not Graduate,Urban,Eligible
+61796,2111146,609,240,Salaried,Graduate,Semiurban,Eligible
+245006,4028828,665,240,Salaried,Graduate,Semiurban,Eligible
+195111,4070191,706,300,Salaried,Graduate,Rural,Eligible
+97942,4679947,634,240,Self-Employed,Graduate,Semiurban,Eligible
+238757,2982764,804,180,Self-Employed,Graduate,Semiurban,Eligible
+93404,2428516,835,180,Salaried,Graduate,Rural,Eligible
+50521,911169,530,300,Salaried,Graduate,Semiurban,Eligible
+235681,3227606,733,360,Salaried,Graduate,Semiurban,Eligible
+240646,2875383,570,300,Self-Employed,Graduate,Urban,Eligible
+90536,2623204,849,300,Unemployed,Graduate,Semiurban,Eligible
+155984,3413991,551,360,Salaried,Graduate,Urban,Eligible
+58203,4270081,568,360,Salaried,Graduate,Semiurban,Eligible
+166865,828493,736,240,Self-Employed,Not Graduate,Urban,Eligible
+178107,2213662,766,120,Self-Employed,Graduate,Urban,Eligible
+182702,3639292,501,300,Salaried,Not Graduate,Semiurban,Eligible
+149946,4116661,672,300,Salaried,Graduate,Semiurban,Eligible
+181355,3914104,588,180,Salaried,Graduate,Rural,Eligible
+146771,4016837,695,360,Self-Employed,Graduate,Urban,Eligible
+208196,4289683,673,360,Self-Employed,Graduate,Rural,Eligible
+59664,4813241,845,180,Self-Employed,Not Graduate,Urban,Eligible
+130164,3079520,824,240,Self-Employed,Not Graduate,Rural,Eligible
+114603,1319711,712,120,Salaried,Graduate,Rural,Eligible
+141739,2861356,722,120,Salaried,Not Graduate,Rural,Eligible
+50963,3577135,810,180,Salaried,Graduate,Urban,Eligible
+93127,593441,523,180,Self-Employed,Graduate,Rural,Eligible
+239360,3808905,741,180,Self-Employed,Not Graduate,Urban,Eligible
+42419,2766632,759,120,Salaried,Graduate,Rural,Eligible
+165391,4687764,501,240,Salaried,Graduate,Semiurban,Eligible
+172196,1137947,803,300,Self-Employed,Not Graduate,Semiurban,Eligible
+128087,4543821,730,180,Self-Employed,Not Graduate,Semiurban,Eligible
+25797,2295222,589,240,Self-Employed,Graduate,Urban,Eligible
+25970,2910276,644,180,Salaried,Graduate,Rural,Eligible
+81947,3334014,646,300,Unemployed,Not Graduate,Rural,Eligible
+41783,2937850,818,300,Self-Employed,Graduate,Rural,Eligible
+39861,4528774,838,360,Self-Employed,Graduate,Rural,Eligible
+55148,919727,773,120,Self-Employed,Graduate,Rural,Eligible
+62248,3676399,711,360,Unemployed,Not Graduate,Rural,Eligible
+212526,4877317,491,180,Unemployed,Not Graduate,Semiurban,Eligible
+166185,1178579,816,120,Self-Employed,Not Graduate,Rural,Eligible
+25055,1349585,503,300,Salaried,Graduate,Urban,Eligible
+163806,2427555,516,120,Salaried,Graduate,Rural,Eligible
+49716,3651207,477,120,Self-Employed,Graduate,Semiurban,Eligible
+115684,4799002,830,360,Self-Employed,Not Graduate,Semiurban,Eligible
+26826,3999395,647,180,Salaried,Graduate,Semiurban,Eligible
+38919,3990692,544,240,Salaried,Graduate,Urban,Eligible
+48762,2261955,482,180,Unemployed,Not Graduate,Semiurban,Eligible
+118542,3262384,615,120,Self-Employed,Graduate,Semiurban,Eligible
+125434,1134849,740,120,Unemployed,Not Graduate,Urban,Eligible
+99836,2369432,848,120,Salaried,Graduate,Rural,Eligible
+161879,1025905,671,240,Self-Employed,Not Graduate,Urban,Eligible
+185146,232904,693,240,Self-Employed,Graduate,Rural,Eligible
+187066,4296830,785,120,Salaried,Graduate,Urban,Eligible
+152334,4043171,811,180,Salaried,Graduate,Urban,Eligible
+144568,2602706,562,180,Unemployed,Graduate,Urban,Eligible
+132043,171026,847,240,Salaried,Graduate,Urban,Eligible
+73200,541671,658,360,Self-Employed,Graduate,Urban,Eligible
+130979,647671,822,300,Self-Employed,Graduate,Rural,Eligible
+20342,3613395,497,360,Self-Employed,Not Graduate,Rural,Not Eligible
+242180,1097108,489,120,Salaried,Graduate,Semiurban,Eligible
+103861,1325838,804,180,Self-Employed,Not Graduate,Urban,Eligible
+193460,4319381,719,300,Salaried,Not Graduate,Rural,Eligible
+239955,4394334,520,180,Self-Employed,Graduate,Semiurban,Eligible
+133299,3838961,808,360,Salaried,Not Graduate,Semiurban,Eligible
+217943,1616901,491,240,Self-Employed,Graduate,Rural,Eligible
+129179,2941695,723,180,Self-Employed,Graduate,Semiurban,Eligible
+48691,1081327,532,360,Salaried,Graduate,Semiurban,Eligible
+24143,4303735,478,240,Salaried,Not Graduate,Rural,Not Eligible
+49464,515806,773,360,Self-Employed,Graduate,Semiurban,Eligible
+236662,3747577,789,240,Salaried,Graduate,Rural,Eligible
+128225,2606502,492,120,Salaried,Not Graduate,Rural,Eligible
+92048,3811614,487,300,Salaried,Graduate,Rural,Eligible
+121486,2308614,696,120,Unemployed,Not Graduate,Urban,Eligible
+77377,874796,461,300,Salaried,Not Graduate,Urban,Eligible
+219968,3781429,749,240,Salaried,Not Graduate,Semiurban,Eligible
+249862,3192291,817,300,Unemployed,Not Graduate,Semiurban,Eligible
+37700,2376552,751,360,Salaried,Not Graduate,Rural,Eligible
+184736,1926358,542,240,Salaried,Graduate,Urban,Eligible
+95859,1784698,526,360,Salaried,Not Graduate,Rural,Eligible
+28988,2457558,722,120,Salaried,Not Graduate,Rural,Eligible
+231952,1382109,474,120,Salaried,Not Graduate,Rural,Eligible
+32357,1483573,665,360,Self-Employed,Graduate,Rural,Eligible
+65769,1462919,629,240,Salaried,Not Graduate,Rural,Eligible
+23916,162130,748,240,Self-Employed,Graduate,Semiurban,Eligible
+127337,4646454,531,120,Salaried,Graduate,Semiurban,Eligible
+157111,1259102,755,180,Salaried,Graduate,Semiurban,Eligible
+92396,908885,730,300,Salaried,Graduate,Rural,Eligible
+34602,840741,545,360,Salaried,Not Graduate,Urban,Eligible
+44947,4942064,593,360,Self-Employed,Graduate,Semiurban,Eligible
+234546,2436040,476,240,Salaried,Not Graduate,Semiurban,Eligible
+204972,1701905,630,240,Salaried,Not Graduate,Semiurban,Eligible
+235362,2079074,554,120,Salaried,Graduate,Semiurban,Eligible
+141146,533112,495,120,Self-Employed,Not Graduate,Rural,Eligible
+144684,1636967,674,240,Salaried,Graduate,Urban,Eligible
+200351,1318582,677,240,Self-Employed,Not Graduate,Rural,Eligible
+161060,4035770,484,120,Salaried,Not Graduate,Rural,Eligible
+119254,386230,524,240,Salaried,Graduate,Rural,Eligible
+85719,2184695,483,300,Self-Employed,Not Graduate,Rural,Eligible
+130637,3971145,722,360,Salaried,Graduate,Semiurban,Eligible
+32841,4184623,585,360,Salaried,Graduate,Urban,Eligible
+62648,2611509,478,180,Unemployed,Not Graduate,Semiurban,Eligible
+189090,1190382,526,180,Salaried,Graduate,Urban,Eligible
+219388,1751234,841,360,Salaried,Graduate,Urban,Eligible
+41614,1189226,552,300,Salaried,Graduate,Rural,Eligible
+40482,3344043,724,180,Salaried,Graduate,Semiurban,Eligible
+37849,1533940,637,300,Self-Employed,Not Graduate,Semiurban,Eligible
+201646,3190167,522,120,Salaried,Graduate,Rural,Eligible
+90203,3312900,573,240,Unemployed,Graduate,Urban,Eligible
+93809,4705373,455,180,Self-Employed,Graduate,Rural,Eligible
+20892,1914719,749,360,Unemployed,Not Graduate,Semiurban,Eligible
+243643,4810176,584,120,Self-Employed,Graduate,Semiurban,Eligible
+118696,2063511,650,360,Unemployed,Graduate,Semiurban,Eligible
+203007,3435350,511,180,Self-Employed,Graduate,Semiurban,Eligible
+182181,3341936,780,120,Salaried,Graduate,Semiurban,Eligible
+50891,4107298,537,300,Salaried,Not Graduate,Semiurban,Eligible
+203912,2398643,677,300,Self-Employed,Graduate,Urban,Eligible
+145670,3982882,799,120,Salaried,Graduate,Urban,Eligible
+158199,1841149,735,120,Self-Employed,Not Graduate,Semiurban,Eligible
+64473,2507387,691,120,Salaried,Graduate,Urban,Eligible
+214474,2548403,806,240,Self-Employed,Graduate,Semiurban,Eligible
+234146,3551845,520,120,Salaried,Graduate,Rural,Eligible
+112308,3129900,836,300,Unemployed,Graduate,Urban,Eligible
+39454,483469,673,120,Salaried,Not Graduate,Urban,Eligible
+214915,4064419,614,300,Salaried,Not Graduate,Urban,Eligible
+223875,3814303,552,360,Self-Employed,Not Graduate,Rural,Eligible
+135501,612305,748,300,Self-Employed,Not Graduate,Rural,Eligible
+152362,4812981,841,360,Self-Employed,Graduate,Urban,Eligible
+69744,3337530,726,360,Unemployed,Graduate,Semiurban,Eligible
+33653,516376,463,120,Salaried,Not Graduate,Rural,Eligible
+237041,2507840,638,180,Self-Employed,Not Graduate,Rural,Eligible
+130046,4196967,743,300,Salaried,Not Graduate,Semiurban,Eligible
+81793,1471160,609,180,Salaried,Graduate,Urban,Eligible
+178829,4671602,759,300,Salaried,Not Graduate,Rural,Eligible
+24078,2150183,733,300,Salaried,Not Graduate,Rural,Eligible
+36546,1208325,476,360,Salaried,Not Graduate,Semiurban,Eligible
+74300,1846608,673,180,Self-Employed,Not Graduate,Urban,Eligible
+122550,2671574,518,180,Salaried,Graduate,Rural,Eligible
+103071,3471837,645,120,Unemployed,Graduate,Urban,Eligible
+61464,4646505,604,180,Salaried,Graduate,Rural,Eligible
+99513,1054987,773,180,Salaried,Graduate,Rural,Eligible
+95467,4805107,798,240,Self-Employed,Not Graduate,Semiurban,Eligible
+139722,2685734,635,240,Salaried,Graduate,Semiurban,Eligible
+148556,726623,665,360,Salaried,Graduate,Urban,Eligible
+222885,4639693,701,300,Self-Employed,Graduate,Rural,Eligible
+205172,1810120,712,300,Salaried,Not Graduate,Urban,Eligible
+85822,3140866,704,120,Salaried,Graduate,Urban,Eligible
+227418,3520908,763,240,Self-Employed,Graduate,Rural,Eligible
+138818,165693,843,300,Salaried,Not Graduate,Rural,Eligible
+61541,1185636,782,180,Self-Employed,Graduate,Semiurban,Eligible
+96912,3463636,504,240,Self-Employed,Graduate,Semiurban,Eligible
+190088,1691376,640,300,Salaried,Graduate,Semiurban,Eligible
+208651,145723,634,300,Salaried,Graduate,Urban,Eligible
+104796,214126,654,360,Salaried,Not Graduate,Semiurban,Eligible
+54563,4149587,661,240,Self-Employed,Not Graduate,Rural,Eligible
+62517,852256,737,180,Salaried,Graduate,Semiurban,Eligible
+42014,592079,618,180,Unemployed,Not Graduate,Rural,Eligible
+180107,2855414,555,300,Salaried,Not Graduate,Rural,Eligible
+134694,682789,633,240,Self-Employed,Graduate,Rural,Eligible
+122674,3300141,792,240,Salaried,Graduate,Rural,Eligible
+173877,2766069,574,120,Salaried,Graduate,Rural,Eligible
+210250,3279667,458,240,Salaried,Not Graduate,Rural,Eligible
+202561,2508862,841,180,Salaried,Graduate,Rural,Eligible
+49817,3913966,528,240,Unemployed,Graduate,Rural,Eligible
+154792,3259298,691,360,Salaried,Not Graduate,Rural,Eligible
+222743,2134878,770,300,Salaried,Not Graduate,Rural,Eligible
+197533,175357,560,240,Salaried,Not Graduate,Rural,Eligible
+94423,1440104,586,360,Salaried,Not Graduate,Semiurban,Eligible
+109108,744011,562,360,Self-Employed,Graduate,Rural,Eligible
+224525,176345,510,240,Unemployed,Not Graduate,Rural,Eligible
+25625,1438535,511,300,Self-Employed,Graduate,Semiurban,Eligible
+139897,1112486,524,180,Salaried,Graduate,Urban,Eligible
+44935,476027,633,360,Salaried,Not Graduate,Rural,Eligible
+225544,1630700,662,180,Self-Employed,Graduate,Semiurban,Eligible
+26983,2582169,456,180,Salaried,Graduate,Semiurban,Eligible
+23426,973213,789,120,Self-Employed,Not Graduate,Rural,Eligible
+94314,1438244,721,360,Salaried,Graduate,Urban,Eligible
+64438,198707,478,180,Salaried,Graduate,Semiurban,Eligible
+132953,346981,787,360,Self-Employed,Graduate,Urban,Eligible
+87500,871493,462,120,Salaried,Not Graduate,Urban,Eligible
+100665,2319325,674,240,Unemployed,Not Graduate,Rural,Eligible
+149061,3363887,636,240,Salaried,Graduate,Semiurban,Eligible
+148059,3962860,651,240,Salaried,Graduate,Urban,Eligible
+234904,3184968,833,120,Salaried,Not Graduate,Semiurban,Eligible
+129501,3122563,821,120,Salaried,Graduate,Urban,Eligible
+148901,4684849,561,180,Salaried,Graduate,Rural,Eligible
+175282,1352643,682,240,Salaried,Graduate,Urban,Eligible
+58421,4011024,834,300,Self-Employed,Graduate,Semiurban,Eligible
+172735,4690668,742,240,Self-Employed,Graduate,Semiurban,Eligible
+217963,2882004,805,180,Salaried,Not Graduate,Urban,Eligible
+91790,4218717,624,180,Salaried,Not Graduate,Rural,Eligible
+59374,774026,563,300,Salaried,Graduate,Semiurban,Eligible
+98321,4406036,654,240,Self-Employed,Not Graduate,Semiurban,Eligible
+81809,2863951,777,360,Self-Employed,Graduate,Semiurban,Eligible
+153754,1185517,822,240,Salaried,Graduate,Rural,Eligible
+218386,401815,725,240,Salaried,Not Graduate,Urban,Eligible
+156372,3627648,733,120,Salaried,Graduate,Rural,Eligible
+47118,2211335,655,120,Salaried,Not Graduate,Semiurban,Eligible
+91010,1619016,578,360,Salaried,Graduate,Urban,Eligible
+177921,2012267,619,180,Unemployed,Graduate,Semiurban,Eligible
+94633,4955964,649,240,Salaried,Graduate,Rural,Eligible
+154042,2196287,777,240,Salaried,Graduate,Urban,Eligible
+179018,486003,672,120,Salaried,Not Graduate,Semiurban,Eligible
+94366,812282,768,240,Salaried,Not Graduate,Semiurban,Eligible
+168199,3460569,460,180,Salaried,Graduate,Rural,Eligible
+110363,4021956,753,120,Salaried,Graduate,Semiurban,Eligible
+49331,4220627,653,240,Salaried,Not Graduate,Rural,Eligible
+104346,3201125,850,240,Self-Employed,Not Graduate,Rural,Eligible
+120321,3865733,639,120,Salaried,Graduate,Rural,Eligible
+18553,2144722,641,240,Unemployed,Graduate,Semiurban,Eligible
+225107,3175985,501,300,Salaried,Graduate,Rural,Eligible
+140470,624176,773,180,Salaried,Graduate,Urban,Eligible
+26422,2737889,731,360,Unemployed,Graduate,Rural,Eligible
+219374,2831591,795,300,Self-Employed,Graduate,Rural,Eligible
+216398,252312,487,300,Salaried,Graduate,Urban,Eligible
+20795,2786711,534,120,Self-Employed,Graduate,Semiurban,Eligible
+55857,3642376,801,300,Salaried,Graduate,Rural,Eligible
+102400,1901194,466,180,Salaried,Not Graduate,Urban,Eligible
+135681,2770416,653,300,Self-Employed,Graduate,Rural,Eligible
+186377,1501760,612,360,Self-Employed,Graduate,Rural,Eligible
+116446,1426631,826,180,Salaried,Graduate,Rural,Eligible
+159918,734518,793,180,Self-Employed,Graduate,Urban,Eligible
+20350,1706425,809,120,Salaried,Not Graduate,Rural,Eligible
+170781,4035653,565,300,Salaried,Graduate,Rural,Eligible
+230372,4684473,685,300,Unemployed,Graduate,Urban,Eligible
+140080,3214568,730,240,Salaried,Not Graduate,Rural,Eligible
+123542,3107723,837,120,Self-Employed,Not Graduate,Semiurban,Eligible
+86931,2431970,452,180,Self-Employed,Not Graduate,Rural,Eligible
+239390,2172874,841,240,Salaried,Graduate,Urban,Eligible
+25703,3142516,592,360,Salaried,Graduate,Rural,Eligible
+84524,3943563,501,120,Unemployed,Not Graduate,Semiurban,Eligible
+50180,2127337,696,180,Self-Employed,Graduate,Urban,Eligible
+218975,2872870,763,300,Self-Employed,Not Graduate,Semiurban,Eligible
+129964,2403893,502,180,Salaried,Not Graduate,Rural,Eligible
+231994,1499014,466,360,Salaried,Graduate,Rural,Eligible
+172316,1522515,809,360,Salaried,Graduate,Urban,Eligible
+147185,485977,824,180,Salaried,Graduate,Rural,Eligible
+138053,2255281,512,300,Salaried,Graduate,Semiurban,Eligible
+65021,3591034,812,300,Self-Employed,Not Graduate,Urban,Eligible
+148395,3459401,814,300,Self-Employed,Not Graduate,Semiurban,Eligible
+176977,4929769,849,120,Salaried,Graduate,Rural,Eligible
+241959,295715,536,120,Salaried,Not Graduate,Urban,Eligible
+145362,3827220,682,180,Self-Employed,Graduate,Urban,Eligible
+235810,3995634,848,120,Salaried,Not Graduate,Urban,Eligible
+237130,2238529,811,180,Unemployed,Graduate,Semiurban,Eligible
+139232,1486599,692,300,Salaried,Not Graduate,Urban,Eligible
+119911,1849800,529,240,Salaried,Not Graduate,Rural,Eligible
+51107,3444542,483,180,Salaried,Graduate,Urban,Eligible
+80295,4324617,553,120,Unemployed,Graduate,Urban,Eligible
+221949,3249354,476,180,Salaried,Not Graduate,Urban,Eligible
+50082,2619518,528,240,Self-Employed,Graduate,Rural,Eligible
+110117,3297877,480,300,Salaried,Not Graduate,Rural,Eligible
+180082,445922,755,180,Salaried,Not Graduate,Urban,Eligible
+73824,3079831,686,180,Self-Employed,Not Graduate,Semiurban,Eligible
+243993,306488,657,240,Salaried,Graduate,Rural,Eligible
+168680,4799599,774,120,Salaried,Graduate,Rural,Eligible
+24575,4457114,614,180,Salaried,Not Graduate,Urban,Not Eligible
+75343,2590886,611,120,Self-Employed,Graduate,Rural,Eligible
+189783,1932996,532,240,Salaried,Graduate,Rural,Eligible
+218260,3688363,628,240,Salaried,Graduate,Rural,Eligible
+233047,3224154,519,240,Unemployed,Not Graduate,Semiurban,Eligible
+215471,3556701,686,300,Self-Employed,Graduate,Semiurban,Eligible
+35349,2626351,849,180,Self-Employed,Graduate,Rural,Eligible
+187287,1257711,663,360,Self-Employed,Graduate,Rural,Eligible
+43559,458932,569,360,Self-Employed,Not Graduate,Semiurban,Eligible
+35759,1488198,725,120,Salaried,Graduate,Rural,Eligible
+178534,2692094,778,360,Salaried,Not Graduate,Semiurban,Eligible
+128934,2177683,639,120,Self-Employed,Not Graduate,Rural,Eligible
+168327,2581194,550,180,Self-Employed,Not Graduate,Urban,Eligible
+215544,1460719,736,240,Unemployed,Not Graduate,Rural,Eligible
+33967,4695561,525,120,Salaried,Graduate,Semiurban,Eligible
+140387,1897041,849,180,Salaried,Not Graduate,Semiurban,Eligible
+211586,4246165,577,120,Salaried,Graduate,Urban,Eligible
+120147,2015707,590,240,Self-Employed,Not Graduate,Semiurban,Eligible
+139434,2273573,741,360,Salaried,Graduate,Urban,Eligible
+228469,3058936,454,360,Self-Employed,Not Graduate,Rural,Eligible
+29575,1389349,531,180,Self-Employed,Not Graduate,Rural,Eligible
+221693,1177461,500,240,Salaried,Graduate,Semiurban,Eligible
+207400,1958034,606,240,Salaried,Not Graduate,Rural,Eligible
+206501,4041030,671,240,Self-Employed,Graduate,Rural,Eligible
+113650,808542,522,300,Unemployed,Graduate,Urban,Eligible
+137688,2243928,588,360,Salaried,Graduate,Urban,Eligible
+103604,3393372,759,240,Salaried,Graduate,Urban,Eligible
+76396,3560596,826,120,Salaried,Graduate,Urban,Eligible
+221100,2228592,455,360,Salaried,Not Graduate,Semiurban,Eligible
+135386,499068,701,360,Salaried,Graduate,Semiurban,Eligible
+185816,177941,460,180,Self-Employed,Graduate,Semiurban,Eligible
+41388,2402830,658,240,Unemployed,Not Graduate,Urban,Eligible
+201030,4069220,802,360,Salaried,Not Graduate,Rural,Eligible
+170852,238275,770,240,Salaried,Graduate,Rural,Eligible
+249445,4448645,543,240,Salaried,Not Graduate,Semiurban,Eligible
+49082,3411958,553,360,Self-Employed,Graduate,Urban,Eligible
+143289,139472,764,360,Salaried,Graduate,Semiurban,Eligible
+136592,1784179,778,240,Self-Employed,Graduate,Rural,Eligible
+142908,1180457,562,120,Salaried,Not Graduate,Rural,Eligible
+30616,4751338,451,240,Self-Employed,Graduate,Urban,Not Eligible
+127764,2818432,628,300,Salaried,Graduate,Rural,Eligible
+87486,1688208,698,180,Self-Employed,Not Graduate,Rural,Eligible
+161225,1462436,627,240,Self-Employed,Graduate,Semiurban,Eligible
+71842,2862648,824,300,Salaried,Graduate,Semiurban,Eligible
+118932,124963,776,120,Salaried,Not Graduate,Semiurban,Eligible
+161847,1361199,765,240,Self-Employed,Not Graduate,Urban,Eligible
+32858,910508,458,300,Self-Employed,Graduate,Semiurban,Eligible
+200534,3138551,792,180,Salaried,Graduate,Urban,Eligible
+184050,3379197,752,240,Salaried,Not Graduate,Urban,Eligible
+31294,2388507,609,300,Salaried,Graduate,Semiurban,Eligible
+33018,786142,686,120,Self-Employed,Graduate,Semiurban,Eligible
+215265,1916078,780,300,Self-Employed,Graduate,Rural,Eligible
+83732,4230211,813,180,Salaried,Graduate,Semiurban,Eligible
+217698,1098077,670,180,Self-Employed,Not Graduate,Rural,Eligible
+133826,900500,466,300,Self-Employed,Graduate,Rural,Eligible
+97406,646454,698,120,Self-Employed,Graduate,Semiurban,Eligible
+81466,4101902,722,120,Salaried,Graduate,Rural,Eligible
+170888,687407,473,240,Salaried,Graduate,Semiurban,Eligible
+43456,2949931,777,360,Salaried,Graduate,Semiurban,Eligible
+111406,4995296,530,120,Salaried,Not Graduate,Urban,Eligible
+98238,3244879,807,300,Salaried,Not Graduate,Urban,Eligible
+53772,2120322,670,120,Salaried,Graduate,Semiurban,Eligible
+99854,1113451,579,240,Salaried,Graduate,Urban,Eligible
+140649,109455,473,240,Self-Employed,Graduate,Semiurban,Eligible
+175194,862259,457,240,Salaried,Graduate,Urban,Eligible
+38035,4769351,747,120,Self-Employed,Graduate,Urban,Eligible
+220396,803657,601,300,Salaried,Graduate,Semiurban,Eligible
+221805,197901,786,180,Salaried,Not Graduate,Semiurban,Eligible
+178538,4098753,542,300,Salaried,Not Graduate,Rural,Eligible
+232435,2151072,819,300,Self-Employed,Graduate,Rural,Eligible
+117283,1849280,827,240,Self-Employed,Not Graduate,Rural,Eligible
+208614,3615640,490,180,Salaried,Graduate,Urban,Eligible
+186725,2662839,709,300,Self-Employed,Graduate,Semiurban,Eligible
+148506,4581536,826,360,Salaried,Not Graduate,Urban,Eligible
+59645,2391234,579,360,Self-Employed,Graduate,Urban,Eligible
+147362,3593142,477,360,Salaried,Graduate,Urban,Eligible
+227113,4406427,801,180,Salaried,Not Graduate,Semiurban,Eligible
+246428,2371766,640,240,Salaried,Graduate,Urban,Eligible
+121951,1492979,460,180,Self-Employed,Not Graduate,Semiurban,Eligible
+75513,4874765,786,360,Salaried,Graduate,Urban,Eligible
+191421,1211289,722,360,Self-Employed,Not Graduate,Semiurban,Eligible
+35620,292664,478,360,Salaried,Graduate,Semiurban,Eligible
+53053,2932949,553,120,Salaried,Graduate,Urban,Eligible
+148370,4935771,457,180,Salaried,Graduate,Urban,Eligible
+247727,523548,832,300,Unemployed,Not Graduate,Rural,Eligible
+94278,4262018,460,300,Self-Employed,Graduate,Rural,Eligible
+120851,4169120,769,180,Salaried,Not Graduate,Urban,Eligible
+92782,4651757,655,120,Self-Employed,Graduate,Rural,Eligible
+120197,2165656,683,120,Salaried,Graduate,Urban,Eligible
+19643,1348384,775,300,Salaried,Graduate,Rural,Eligible
+155975,2609500,808,240,Salaried,Graduate,Urban,Eligible
+156327,798044,501,240,Salaried,Not Graduate,Semiurban,Eligible
+91210,4229967,457,360,Salaried,Graduate,Urban,Eligible
+79255,3350244,499,120,Self-Employed,Not Graduate,Urban,Eligible
+194692,2468296,723,300,Salaried,Graduate,Semiurban,Eligible
+61583,2627711,677,180,Self-Employed,Graduate,Urban,Eligible
+28919,3589397,483,360,Self-Employed,Graduate,Semiurban,Not Eligible
+27380,2663523,543,360,Self-Employed,Not Graduate,Urban,Eligible
+222566,4215052,665,240,Self-Employed,Not Graduate,Urban,Eligible
+102531,4630633,742,180,Self-Employed,Graduate,Rural,Eligible
+41625,4753971,587,180,Salaried,Not Graduate,Rural,Eligible
+221920,3138396,830,120,Salaried,Graduate,Rural,Eligible
+52480,3738498,847,360,Salaried,Graduate,Urban,Eligible
+96107,1624212,757,120,Unemployed,Not Graduate,Semiurban,Eligible
+22799,286771,632,240,Salaried,Graduate,Urban,Eligible
+175545,2060326,801,240,Salaried,Not Graduate,Urban,Eligible
+180237,4371382,741,300,Self-Employed,Not Graduate,Semiurban,Eligible
+193518,754129,658,360,Salaried,Not Graduate,Semiurban,Eligible
+79026,2773992,627,240,Self-Employed,Not Graduate,Semiurban,Eligible
+94119,1042338,783,300,Salaried,Graduate,Urban,Eligible
+235643,2203432,673,240,Salaried,Not Graduate,Rural,Eligible
+208620,802415,523,240,Self-Employed,Graduate,Rural,Eligible
+26620,3700249,850,120,Salaried,Graduate,Urban,Eligible
+178516,4070427,477,180,Salaried,Graduate,Urban,Eligible
+206555,3815934,728,240,Salaried,Graduate,Semiurban,Eligible
+147744,3553879,713,120,Salaried,Not Graduate,Semiurban,Eligible
+166458,1252249,685,180,Self-Employed,Not Graduate,Rural,Eligible
+18230,2698690,470,240,Self-Employed,Graduate,Semiurban,Eligible
+24972,613449,647,240,Salaried,Graduate,Urban,Eligible
+26141,1934402,807,360,Salaried,Not Graduate,Urban,Eligible
+54882,2578493,546,360,Salaried,Graduate,Urban,Eligible
+247880,3375622,727,300,Self-Employed,Not Graduate,Semiurban,Eligible
+165170,574331,794,120,Self-Employed,Not Graduate,Urban,Eligible
+199489,4083236,831,240,Salaried,Graduate,Rural,Eligible
+86575,2348633,656,300,Salaried,Graduate,Rural,Eligible
+235515,4418042,575,240,Unemployed,Graduate,Urban,Eligible
+64148,2684629,730,240,Self-Employed,Graduate,Rural,Eligible
+227334,2780379,644,240,Salaried,Graduate,Semiurban,Eligible
+25144,3493697,701,240,Self-Employed,Graduate,Urban,Eligible
+22742,4117437,747,240,Salaried,Graduate,Semiurban,Eligible
+36304,872362,734,120,Salaried,Graduate,Semiurban,Eligible
+201708,2605399,547,240,Self-Employed,Graduate,Urban,Eligible
+77739,246777,753,180,Salaried,Not Graduate,Rural,Eligible
+122665,2425197,667,300,Salaried,Graduate,Urban,Eligible
+127344,4086221,823,360,Unemployed,Not Graduate,Urban,Eligible
+201177,4340616,714,240,Self-Employed,Graduate,Urban,Eligible
+98906,1489249,807,180,Salaried,Graduate,Urban,Eligible
+19558,1993232,842,360,Self-Employed,Graduate,Urban,Eligible
+107662,2802650,848,300,Self-Employed,Not Graduate,Semiurban,Eligible
+84862,2039972,748,240,Salaried,Graduate,Semiurban,Eligible
+187564,972587,689,120,Unemployed,Graduate,Urban,Eligible
+192307,1594065,497,120,Self-Employed,Graduate,Rural,Eligible
+39334,2079877,604,180,Salaried,Not Graduate,Rural,Eligible
+201980,2641638,640,180,Salaried,Graduate,Rural,Eligible
+34354,4611587,762,300,Self-Employed,Graduate,Semiurban,Eligible
+161773,2769765,686,240,Unemployed,Not Graduate,Rural,Eligible
+108313,1996871,626,360,Salaried,Graduate,Semiurban,Eligible
